@@ -1,0 +1,7 @@
+﻿Evidence ID,Exact Row Reference,Observation,Interpretation,Confidence
+O1,Inventory rows 2–9,"F1–F4 are report_v1.txt, version 1. F5–F8 are report_v2.txt, version 2.","The inventory contains two version labels, but report contents are unavailable for direct comparison.",High for labels
+O2,Inventory row 2; Activity row 2,F1 is linked to A1. Account: analyst-A. Action: open.,"The log identifies an account label, not the real person.",High for recorded data
+O3,Inventory rows 3–5; Activity rows 3–5 (F2–F4 / A2–A4),"F2–F4 are linked to analyst-A, with save and open actions.",The log records these actions under analyst-A but does not identify who controlled the account.,High for recorded data
+O4,Inventory rows 6–9; Activity rows 6–9 (F5–F8 / A5–A8),"F5–F8 are linked to service-B, with open, save, open and save actions.",The log records these actions under service-B but does not establish who or what controlled the account.,High for recorded data
+O5,Inventory rows 2–9; Activity rows 2–9,Every activity timestamp is one minute later than its corresponding inventory timestamp.,The timestamps represent different recorded events; the difference does not prove causation.,High for calculation
+O6,Inventory rows 2–9,"File sizes increase from 117 to 236 bytes, by 17 bytes each time.","The size pattern is visible, but missing report contents prevent identifying what changed.",High for size pattern

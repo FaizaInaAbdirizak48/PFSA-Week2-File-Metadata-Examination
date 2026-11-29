@@ -1,0 +1,9 @@
+﻿Record ID,Filename,Version,Modified (UTC),Size (Bytes),Event ID,Account Label,Action,Activity Timestamp (UTC),Match Status,Time Difference
+F1,report_v1.txt,1.0,09:03,117.0,A1,analyst-A,open,09:04,Matched,1 minute
+F2,report_v1.txt,1.0,09:06,134.0,A2,analyst-A,save,09:07,Matched,1 minute
+F3,report_v1.txt,1.0,09:09,151.0,A3,analyst-A,open,09:10,Matched,1 minute
+F4,report_v1.txt,1.0,09:12,168.0,A4,analyst-A,save,09:13,Matched,1 minute
+F5,report_v2.txt,2.0,09:15,185.0,A5,service-B,open,09:16,Matched,1 minute
+F6,report_v2.txt,2.0,09:18,202.0,A6,service-B,save,09:19,Matched,1 minute
+F7,report_v2.txt,2.0,09:21,219.0,A7,service-B,open,09:22,Matched,1 minute
+F8,report_v2.txt,2.0,09:24,236.0,A8,service-B,save,09:25,Matched,1 minute
